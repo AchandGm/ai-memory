@@ -28,3 +28,13 @@
 ## 记忆规矩（2026-12-23 Yue定）
 - 每个 Gemini 对话/任务建一份专属记忆：tasks/<任务名>.md，含目标、纪律、进展、判定、待办；开始前先读，结束更新。
 - 本文件是总记忆索引，任务记忆与总记忆冲突以总记忆纪律为准。
+
+## 2026-12-23 下午核心进展
+- 共享工作台真文档：https://docs.google.com/document/d/1aQQZqcp4J1RGpcxm2LTgwjbKbqkOvPvm6e5DRTWsIGk/edit（Archer实建，Gemini生成链接404作废，链接以实建实查为准）
+- 数据资产总册：https://docs.google.com/document/d/17ckP5q2lMFey29fUpEPBXx9FOPtC8Qm2/edit
+- 模块1 tdx_health_audit.py实跑WARN：日线30128579行水位20261222，历史重复12组/OHLC异常445/脏日期96638，近5日零新增，fin PIT待指定列。
+- 五模块路线：体检→HF同步→分钟补洞→财务PIT对齐→研报事件因子化。
+- 驾驶舱样张cockpit.html：裁决条+0%+五证+健康行，KLineChart抽屉/AG Grid/热力/持仓本地导入；审核P0抽屉空白/P1主线去重stale提位/P2图标对齐色阶，修复中。
+- 新手层：人话大字规则映射+三行解释+新手/专业切换+非荐股横幅+30秒引导。
+- 脉搏告警：交易时段2分钟无帧通报，Work内置定时09:00拉起自检。
+- 用量：当前6% 17:21重置，周1% 12-30重置，半小时查一次。
